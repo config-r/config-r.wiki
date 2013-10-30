@@ -1,1 +1,2 @@
-Welcome to the config-r wiki!
+### TL;DR
+[[Quickstart]]
