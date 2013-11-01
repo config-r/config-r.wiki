@@ -1,4 +1,4 @@
-* Create a console app in Visual Studio
+* Create a console application in Visual Studio
 * In the project properties, under Debug, uncheck "Enable the Visual Studio hosting process"*
 * Install ConfigR from [NuGet](https://nuget.org/packages/ConfigR/ "ConfigR on Nuget")
 * Add a new file named the same as your project output file with a `csx` extension, e.g. `ConsoleAppliction1.exe.csx` and in the file properties set `Copy to Output Directory` to `Copy always`
@@ -22,4 +22,4 @@ void Main(string[] args)
 
 Congratulations! You've freed yourself from the shackles of XML and strings! :trophy:
 
-\* Currently the Visual Studio hosting process is not supported. An [issue](https://github.com/config-r/config-r/issues/86) has been raised to fix this.
+\* *Currently the Visual Studio hosting process is not supported. An [issue](https://github.com/config-r/config-r/issues/86) has been raised to fix this.*
