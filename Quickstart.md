@@ -19,4 +19,6 @@ void Main(string[] args)
 }
 ```
 
+* Build the project and run the exe directly. If you try to run through Visual Studio you will run into the error "Could not find file ConsoleAppliction1.vshost.exe.csx"
+
 Congratulations! You've freed yourself from the shackles of XML and strings! :trophy:
