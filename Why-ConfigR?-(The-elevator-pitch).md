@@ -15,4 +15,4 @@ A natural extension of this strategy is to also use the app version allowing for
 ```csharp
 Load("\\configserver\configshare\{app name}\{app version}\{machine name}.csx");
 ```
-Removing the need for string conversion is of course another benefit. The `"foo"` value gets added as an `int` in the config. `Get<T>()` just casts from the internal storage as a dictionary of dynamic object, no conversion takes place at all.
+Removing the need for string conversion is of course another benefit. The `"foo"` value gets added as an `int` in the config. `Get<T>()` just casts from the internal storage as a dictionary of dynamic objects, no conversion takes place at all.
