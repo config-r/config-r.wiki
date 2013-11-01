@@ -1,4 +1,5 @@
 * Create a console app in Visual Studio
+* In the project properties, under Debug, uncheck "Enable the Visual Studio hosting process"*
 * Install ConfigR from [NuGet](https://nuget.org/packages/ConfigR/ "ConfigR on Nuget")
 * Add a new file named the same as your project output file with a `csx` extension, e.g. `ConsoleAppliction1.exe.csx` and in the file properties set `Copy to Output Directory` to `Copy always`
 * Add some configuration to the csx file e.g.
@@ -19,6 +20,6 @@ void Main(string[] args)
 }
 ```
 
-* Build the project and run the exe directly. If you try to run through Visual Studio you will run into the error "Could not find file ConsoleAppliction1.vshost.exe.csx"
-
 Congratulations! You've freed yourself from the shackles of XML and strings! :trophy:
+
+\* Currently the Visual Studio hosting process is not supported. An [issue](https://github.com/config-r/config-r/issues/86) has been raised to fix this.
