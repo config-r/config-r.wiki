@@ -1,2 +1,2 @@
-[[Quickstart]]
-[[Why ConfigR? (The elevator pitch)]]
+* [[Quickstart]]
+* [[Why ConfigR? (The elevator pitch)]]
