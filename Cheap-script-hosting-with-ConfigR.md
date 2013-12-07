@@ -2,7 +2,7 @@ Although the primary intention of ConfigR is to decouple application code and ru
 
 Here's all you need to do:
 
-1. Install ConfigR in your project using NuGet
+1. Add ConfigR to your project using NuGet (https://www.nuget.org/packages/ConfigR/)
 1. Add at least one line to your app to invoke ConfigR. This can be the retrieval of a config value, or it can just be an explicit call to load your .csx file
 ```csharp
 Configurator.LoadLocal(); // loads YourApplication.exe.csx
