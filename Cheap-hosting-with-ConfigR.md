@@ -1,0 +1,16 @@
+Although the primary intention of ConfigR is to decouple application code and runtime configuration strategy, you can also use ConfigR as a quick and easy way to execute some arbitrary script from your application. 
+
+Here's all you need to do:
+
+1. Install ConfigR in your project using NuGet
+1. Add at least one line to your app to invoke ConfigR. This can be the retrieval of a config value, or it can just be an explicit call to load your .csx file
+```csharp
+Configurator.LoadLocal(); // loads YourApplication.exe.csx
+```
+or
+```csharp
+Configurator.Load("Some.csx");
+```
+1. Add *any C# code you like* to your .csx file
+
+Voilà!
