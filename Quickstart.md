@@ -4,7 +4,7 @@
 * Add a new file named the same as your project output file with a `csx` extension, e.g. `ConsoleApplication1.exe.csx` and in the file properties set `Copy to Output Directory` to `Copy always`
 * Add some configuration to the csx file e.g.
 ```csharp
-// regular C#, no restrictions!
+// regular C#, no restrictions!*
 Add("Count", 123);
 Add("Uri", new Uri("https://github.com/config-r/config-r"));
 ```
@@ -18,8 +18,9 @@ void Main(string[] args)
     Console.WriteLine("Uri: {0}", uri);
 }
 ```
-* Run your application, e.g. press <kbd>F5</kbd>
+Run your application, e.g. press <kbd>F5</kbd>
 
 Congratulations! You've freed yourself from the shackles of XML and strings!
 
-\* *Currently the Visual Studio hosting process is not supported. An [issue](https://github.com/config-r/config-r/issues/86) has been raised to fix this.*
+\* *At the time of writing the current Roslyn release lacks support for `async/await` and `dynamic`.*
+
