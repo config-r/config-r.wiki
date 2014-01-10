@@ -1,5 +1,4 @@
 * Create a console application in Visual Studio
-* In the project properties, under Debug, uncheck "Enable the Visual Studio hosting process" *
 * Install ConfigR from [NuGet](https://nuget.org/packages/ConfigR/ "ConfigR on Nuget")
 * Add a new file named the same as your project output file with a `csx` extension, e.g. `ConsoleApplication1.exe.csx` and in the file properties set `Copy to Output Directory` to `Copy always`
 * Add some configuration to the csx file e.g.
