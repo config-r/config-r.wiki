@@ -11,8 +11,8 @@ Add("Uri", new Uri("https://github.com/config-r/config-r"));
 ```csharp
 void Main(string[] args)
 { 
-    var count = Configurator.Get<int>("Count");     // it's a System.Int32!
-    var uri = Configurator.Get<Uri>("Uri");         // it's a System.Uri!
+    var count = Config.Global.Get<int>("Count");     // it's a System.Int32!
+    var uri = Config.Global.Get<Uri>("Uri");         // it's a System.Uri!
     Console.WriteLine("Count: {0}", count);
     Console.WriteLine("Uri: {0}", uri);
 }
