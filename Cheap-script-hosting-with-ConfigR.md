@@ -5,11 +5,11 @@ Here's all you need to do:
 1. Add ConfigR to your project using NuGet (https://www.nuget.org/packages/ConfigR/)
 1. Add at least one line to your app to invoke ConfigR. This can be the retrieval of a config value, or it can just be an explicit call to load your .csx file
 ```csharp
-Configurator.LoadLocal(); // loads YourApplication.exe.csx
+Config.Global.LoadLocalScriptFile(); // loads YourApplication.exe.csx
 ```
 or
 ```csharp
-Configurator.Load("Some.csx");
+Config.Global.LoadScriptFile("Some.csx");
 ```
 1. Add *any C# code you like* to your .csx file
 
