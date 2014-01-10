@@ -1,6 +1,6 @@
 ConfigR allows you to write your config in C# instead of XML - that's really all there is to it. From that point on you can use your imagination to go wild in what you do in that C#.
 
-So far the main benefit found is being able completely decouple apps from configuration strategy, allowing each to evolve separately. E.g. the apps just dumbly retrieve config values and the config script can inspect the current machine name, app version etc., go and fetch the appropriate config from a network share or HTTP endpoint, etc.
+So far the main benefit found is being able to completely decouple apps from configuration strategy, allowing each to evolve separately. E.g. the apps just dumbly retrieve config values and the config script can inspect the current machine name, app version etc., go and fetch the appropriate config from a network share or HTTP endpoint, etc.
 
 At the time of writing, in a current real world use of ConfigR, the current machine name is determined and then the script executes
 ```csharp
