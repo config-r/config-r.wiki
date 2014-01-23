@@ -2,12 +2,15 @@
 * Install ConfigR from [NuGet](https://nuget.org/packages/ConfigR/ "ConfigR on Nuget")
 * Add a new file named the same as your project output file with a `csx` extension, e.g. `ConsoleApplication1.exe.csx` and in the file properties set `Copy to Output Directory` to `Copy always`
 * Add some configuration to the csx file e.g.
+
 ```csharp
 // regular C#, no restrictions!*
 Add("Count", 123);
 Add("Uri", new Uri("https://github.com/config-r/config-r"));
 ```
+
 * Add some code to your project which uses the configuration, e.g.:
+
 ```csharp
 void Main(string[] args)
 { 
@@ -17,9 +20,9 @@ void Main(string[] args)
     Console.WriteLine("Uri: {0}", uri);
 }
 ```
-Run your application, e.g. press <kbd>F5</kbd>
+
+* Run your application, e.g. press <kbd>F5</kbd>
 
 Congratulations! You've freed yourself from the shackles of XML and strings!
 
 \* *At the time of writing the current Roslyn release lacks support for `async/await` and `dynamic`.*
-
