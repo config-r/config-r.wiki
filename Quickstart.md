@@ -25,4 +25,4 @@ void Main(string[] args)
 
 Congratulations! You've freed yourself from the shackles of XML and strings!
 
-\* *At the time of writing the current Roslyn release lacks support for `async/await` and `dynamic`.*
+\* _***Note:*** At the time of writing the current Roslyn release lacks support for `async/await` and  `dynamic`._
