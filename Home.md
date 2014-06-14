@@ -1,6 +1,6 @@
 ### TL;DR
 * [[Quickstart]]
 
-### Moar pages
+### Moar
 * [[Why ConfigR? (The elevator pitch)]]
 * [[Cheap script hosting with ConfigR]]
