@@ -3,19 +3,19 @@ Dynamically loaded assemblies can be referenced and used in your config files.
 For a regular local config file:
 ```C#
 // MyApp.exe
-var assembly = Assembly.Load("MyAssembly");
+var assembly = Assembly.Load(typeof(Foo).Assembly);
 Config.GlobalAutoLoadingReferences.Add(assembly);
-var myConfigItem = Config.Global.Get<object>("foo");
+var myConfigItem = Config.Global.Get<object>("myconfigitem");
 ```
 ```C#
 // MyApp.csx
-Add("myconfigitem", new SomeTypeFromMyAssembly());
+Add("myconfigitem", new SomeTypeFromTheFooAssembly());
 ```
 
-For a custom config file:
+For a config file in a custom location:
 ```C#
 // MyApp.exe
-var assembly = Assembly.Load("MyAssembly");
-Config.Global.LoadScriptFile("MyConfig.csx", assembly);
-var myConfigItem = Config.Global.Get<object>("foo");
+var assembly = Assembly.Load(typeof(Foo).Assembly);
+Config.Global.LoadScriptFile("\\path\to\MyConfig.csx", assembly);
+var myConfigItem = Config.Global.Get<object>("myconfigitem");
 ```
