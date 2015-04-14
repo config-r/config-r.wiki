@@ -15,7 +15,7 @@ Add("myconfigitem", new SomeTypeFromTheFooAssembly());
 For a config file in a custom location:
 ```C#
 // MyApp.exe
-var assembly = Assembly.Load(typeof(Foo).Assembly);
+var assembly = typeof(Foo).Assembly;
 Config.Global.LoadScriptFile("\\path\to\MyConfig.csx", assembly);
 var myConfigItem = Config.Global.Get<object>("myconfigitem");
 ```
