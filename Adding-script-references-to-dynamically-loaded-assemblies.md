@@ -3,7 +3,7 @@ Dynamically loaded assemblies can be referenced and used in your config files.
 For a regular local config file:
 ```C#
 // MyApp.exe
-var assembly = Assembly.Load(typeof(Foo).Assembly);
+var assembly = typeof(Foo).Assembly; // Or you can use Assembly.Load("Path to your assembly");
 Config.GlobalAutoLoadingReferences.Add(assembly);
 var myConfigItem = Config.Global.Get<object>("myconfigitem");
 ```
