@@ -28,7 +28,7 @@ void Main(string[] args)
 Congratulations! You've freed yourself from the shackles of XML and strings!
 
 ### A Note on Web Apps
-For a web app, the Web.csx file should not be set to copy to the output folder. Rather, it should live in the root, alongside Web.config. It is this file that is executed at runtime. If Web.csx is set to copy to the output folder then it also appears there, but is not used. If someone sees this and assumes it is being executed then the path used in #r doesn't make any sense, but if it is recognised that the Web.csx in root is being executed then the path does make sense. When references assemblies in the Web.csx file use a path to the dll *relative* to the Web.csx, for example:
+For a web app, the Web.csx file should *not* be set to copy to the output folder. It should live in the root, alongside Web.config, and it will be executed from there. If Web.csx is set to copy to the output folder then it also appears there, but is not used. If someone sees this and assumes it is being executed then they this may cause confusion. When referencing assemblies in Web.csx, use a path to the assembly *relative* to the Web.csx, for example:
 
 ```csharp
 #r "bin\Custom.Library.dll"
