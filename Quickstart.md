@@ -6,7 +6,7 @@
 * Add some configuration to the csx file e.g.
 
 ```csharp
-// regular C#, no restrictions!*
+// regular C#, no restrictions!
 Add("Count", 123);
 Add("Uri", new Uri("https://github.com/config-r/config-r"));
 ```
@@ -34,5 +34,3 @@ For a web app, the Web.csx file should *not* be set to copy to the output folder
 #r "bin\Custom.Library.dll"
 Add("my-key", new Custom.Library.MyCustomType("foo", "bar"));
 ```
-
-\* _***Note:*** At the time of writing the current Roslyn release lacks support for `async/await` and  `dynamic`._
