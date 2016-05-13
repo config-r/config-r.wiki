@@ -1,3 +1,5 @@
+*This code samples in this page only applies to versions of ConfigR prior to 1.0.*
+
 Dynamically loaded assemblies can be referenced and used in your config files.
 
 For a regular local config file:
