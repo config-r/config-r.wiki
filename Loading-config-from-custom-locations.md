@@ -1,4 +1,4 @@
-*This code samples in this page only applies to versions of ConfigR prior to 1.0.*
+*This code samples in this page only apply to versions of ConfigR prior to 1.0.*
 
 Easy peasy:
 
