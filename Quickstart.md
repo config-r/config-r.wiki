@@ -1,3 +1,5 @@
+*This page only applies to versions of ConfigR prior to 1.0.*
+
 * Create a .NET 4.5 console application in Visual Studio (other project types are also supported)
 * Install ConfigR from [NuGet](https://nuget.org/packages/ConfigR/ "ConfigR on Nuget")
 * Add a new file named the same as your project output file with a `csx` extension, e.g. `ConsoleApplication1.exe.csx` and in the file properties set `Copy to Output Directory` accordingly:
