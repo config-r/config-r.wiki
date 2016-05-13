@@ -1,3 +1,5 @@
+*This code samples in this page only apply to versions of ConfigR prior to 1.0.*
+
 Although the primary intention of ConfigR is to decouple application code and runtime configuration strategy, you can also use ConfigR as a quick and easy way to just execute some arbitrary C# script from your application. 
 
 Here's all you need to do:
