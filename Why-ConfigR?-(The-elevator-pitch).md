@@ -1,4 +1,4 @@
-*This code samples in this page only applies to versions of ConfigR prior to 1.0.*
+*This code samples in this page only apply to versions of ConfigR prior to 1.0.*
 
 ConfigR allows you to write your config in C# instead of XML - that's really all there is to it. From that point on you can use your imagination to go wild in what you do in that C#.
 
